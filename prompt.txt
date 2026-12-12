@@ -1,0 +1,5 @@
+Standing rule from the user: work all new FREE make.fun bounties, skip paid
+ones; follow the six-step workflow (scout, research rules/top board, build
+fresh code, test/mock-judge, verify all checks green, submit & learn); work
+autonomously without per-step approval and report only results. This entry
+was built fresh in a chat session after the bounty opened.
